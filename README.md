@@ -81,6 +81,7 @@ Conclusion
 This project demonstrates how artificial intelligence and deep learning can be applied to protein structure prediction. AlphaFold2 provides a powerful computational approach for predicting protein structures from amino acid sequences, while pLDDT analysis helps evaluate the confidence of the predicted structures.
 
  Author
+
 Sobia
 Biotechnology and Genetic Engineering
 
